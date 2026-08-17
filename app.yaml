@@ -1,0 +1,4 @@
+kind: wasmer.io/App.v0
+name: bien-vay-mica-hut-noi
+owner: vivudana2023
+package: .

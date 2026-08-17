@@ -1,0 +1,15 @@
+[package]
+name = "vivudana2023/bien-vay-mica-hut-noi"
+version = "0.1.0"
+description = "Bien vay mica hut noi - bai viet va tai lieu PDF"
+
+[dependencies]
+"wasmer/static-web-server" = "^1"
+
+[fs]
+"/public" = "public"
+
+[[command]]
+name = "script"
+module = "wasmer/static-web-server:webserver"
+runner = "https://webc.org/runner/wasi"
